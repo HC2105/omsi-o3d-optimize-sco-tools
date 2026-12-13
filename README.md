@@ -75,4 +75,4 @@ This repo intentionally ships one self-contained app file. All state, all UI, al
 
 ## Credits
 
-OMSI O3D Optimize & SCO Tools V1.01 — Released by HC2105 @ [TJ x HC Studio](https://www.facebook.com/TJ9385omsistudio), 2026. Coded with Gemini.
+OMSI O3D Optimize & SCO Tools V1.01 — Released by HC2105 @ [HKBTS](https://www.facebook.com/hkbustrainstudio), 2026. Coded with Gemini.
